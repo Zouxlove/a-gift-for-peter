@@ -1,10 +1,9 @@
-# A Christmas Card for Peter
+# Merry Christmas, Dear Peter
 
-A small all-English Starlight Tree greeting card for Peter.
+Wishing you peace, love and joy this Christmas.
 
-- Greeting-card cover (tap the card to open): https://zouxlove.github.io/a-gift-for-peter/card/
-- Direct animated greeting: https://zouxlove.github.io/a-gift-for-peter/
+Open the greeting card: https://zouxlove.github.io/a-gift-for-peter/card/
 
-The cover looks like a burgundy-and-gold Christmas card. Tapping it opens the gift automatically, then the script greeting "Merry Christmas, Dear Peter" fades in and the tree grows from starlight with live fireworks and snow. Rendering is native Canvas, so it stays sharp on phones and desktops.
+Tap the card to open your gift and watch the Starlight Tree come alive.
 
 Original animation: Starlight Tree by DYillion (MIT) - https://github.com/DYillion/christmas-tree
